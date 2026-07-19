@@ -49,6 +49,7 @@ def listen_for_wake_word():
             pass
     return False
 
+
 def listen_for_command():
     """Listen to your full command while Jarvis is awake"""
     recognizer = sr.Recognizer()
@@ -85,7 +86,7 @@ def run_jarvis():
     print("=" * 40)
     print("   JARVIS IS READY")
     print("   Say 'Hello Jarvis' to wake me up")
-    print("   Say 'Sleep Jarvis' to put me to sleep")
+    print("   Say 'Jarvis,go to sleep' to put me to sleep")
     print("   Say 'Bye Jarvis' to shut me down")
     print("=" * 40)
 
