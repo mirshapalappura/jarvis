@@ -37,7 +37,7 @@ def listen_for_wake_word():
     """Listen ONLY for 'hello jarvis' while sleeping"""
     recognizer = sr.Recognizer()
     with sr.Microphone() as source:
-        print("😴 Sleeping... say 'Hello Jarvis' to wake me up")
+        print("😴 Sleeping.... say 'Hello Jarvis' to wake me up")
         recognizer.adjust_for_ambient_noise(source, duration=0.5)
         try:
             audio = recognizer.listen(source, timeout=3, phrase_time_limit=4)
